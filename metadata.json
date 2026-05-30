@@ -1,0 +1,6 @@
+{
+  "name": "İSU - CALCULATOR",
+  "description": "Calculadora inteligente com reconhecimento de voz, visão computacional e síntese de fala (Calculadora Faladora).",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["Vision AI", "Voice Synthesis", "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
